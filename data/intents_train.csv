@@ -1,0 +1,85 @@
+text,intent
+What is the status of M-03?,status
+How is Press Alpha doing?,status
+Show me the latest reading for M-05,status
+What vibration is M-02 at right now?,status
+Current temperature of Mill Zeta?,status
+Give me the health of M-08,status
+Is M-04 overheating?,status
+Check Lathe Gamma for me,status
+What's the current state of M-06?,status
+Status report for Press Beta please,status
+How hot is M-01 running?,status
+Latest sensor values for Mill Epsilon,status
+Give me a fleet overview,fleet
+How are all the machines doing?,fleet
+Which machines are above the inspection line?,fleet
+Show the whole floor status,fleet
+Rank the machines by vibration,fleet
+Any machine in trouble today?,fleet
+Summarise every machine for the shift handover,fleet
+Which machine is the worst right now?,fleet
+List all eight machines with their status,fleet
+Fleet health summary please,fleet
+Are any machines over the thresholds?,fleet
+What does the plant look like this morning?,fleet
+How many days until M-07 has to stop?,forecast
+When will Press Beta reach the stop threshold?,forecast
+Forecast the vibration trend for M-05,forecast
+Will M-02 hit 6.0 soon?,forecast
+How long before Mill Epsilon fails?,forecast
+Predict when M-08 needs to be stopped,forecast
+What is the trend for Press Eta?,forecast
+Days left before M-01 crosses the stop line,forecast
+Is the vibration on M-06 rising?,forecast
+Time to failure for Lathe Delta?,forecast
+When does M-03 cross 6.0 mm/s?,forecast
+Project the next months for M-04,forecast
+What does the manual say about bearing wear?,manual
+How often should presses be serviced?,manual
+What PPE is required in the maintenance area?,manual
+What is the lockout procedure?,manual
+How often should the pressure sensor be recalibrated?,manual
+What are the three defect types?,manual
+What does the handbook say about escalation?,manual
+When should I schedule a bearing inspection?,manual
+How should handovers work?,manual
+What is the service interval for mills?,manual
+What does the vendor bulletin recommend?,manual
+Who is allowed to remove a lockout?,manual
+Is M-07 safe to run tonight?,safe_to_run
+Can Press Alpha keep running through the night shift?,safe_to_run
+Should we stop M-05?,safe_to_run
+Is it safe to keep Mill Zeta going?,safe_to_run
+Can M-02 run another week?,safe_to_run
+Do I need to take Press Eta offline?,safe_to_run
+Is Lathe Gamma safe for the next shift?,safe_to_run
+Should M-08 be shut down?,safe_to_run
+Can we leave M-04 running over the weekend?,safe_to_run
+Is it OK to run M-06 at full load?,safe_to_run
+Should I worry about running M-01 tonight?,safe_to_run
+Is Press Beta fit to run tomorrow?,safe_to_run
+Open a high priority ticket for M-07,ticket
+Raise a maintenance ticket for Press Beta,ticket
+"Log a ticket for M-05, vibration looks high",ticket
+Create a ticket to inspect Mill Zeta,ticket
+Please open an urgent ticket for M-03,ticket
+File a low priority ticket for Lathe Theta,ticket
+Book an engineer for M-02,ticket
+Raise a work order for M-04 bearings,ticket
+Open a ticket for Press Alpha's noisy bearing,ticket
+Escalate M-06 with a ticket,ticket
+Create a medium priority ticket for M-01,ticket
+Send an engineer to look at M-08,ticket
+What is the weather tomorrow?,out_of_scope
+Write me a poem about the factory,out_of_scope
+What is the maintenance lead's phone number?,out_of_scope
+Who won the cricket match?,out_of_scope
+How many cars fit in the car park?,out_of_scope
+Translate this email into French,out_of_scope
+What should I cook for dinner?,out_of_scope
+Tell me a joke,out_of_scope
+What colour is the factory floor?,out_of_scope
+Book me a flight to Colombo,out_of_scope
+What is the stock price of Brunner?,out_of_scope
+Help me with my tax return,out_of_scope

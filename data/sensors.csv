@@ -1,0 +1,9 @@
+machine_id,machine_name,line,type,temp_c,age_years
+M-01,Press Alpha,A,press,61.5,6
+M-02,Press Beta,A,press,60.7,4
+M-03,Lathe Gamma,B,lathe,55.2,7
+M-04,Lathe Delta,B,lathe,56.9,5
+M-05,Mill Epsilon,C,mill,66.4,8
+M-06,Mill Zeta,C,mill,58.3,3
+M-07,Press Eta,B,press,68.9,12
+M-08,Lathe Theta,A,lathe,54.6,2
